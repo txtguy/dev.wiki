@@ -1,10 +1,23 @@
 Welcome to the dev wiki!
 
-Wiki pages
+Wiki pages:
 - are **searchable**
+- are **exportable**
 
-- are **exportable** - e.g. `dev.wiki`:
+## Example: `dev.wiki`
+
+- Exporting: (using `git clone`)
 
 ```sh
-git clone https://github.com/txtguy/dev.wiki dev_wiki
+git clone --depth 1 https://github.com/txtguy/dev.wiki dev_wiki
+
+cd dev_wiki
+```
+
+- Updating: (using `git pull`)
+
+```sh
+# // In the `dev_wiki` dir
+
+git pull
 ```
