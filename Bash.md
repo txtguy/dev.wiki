@@ -12,3 +12,8 @@ Some notes:
 - `${a#*_}` & `${tmp%_*}` - https://stackoverflow.com/a/428580
 - `${data##*,}` - https://stackoverflow.com/a/22727262
 
+ALT:
+- Using `cut`: ``SUBSTRING=$(`uname -r` | cut -d'-' -f 1)`` - https://stackoverflow.com/a/428118
+
+
+
