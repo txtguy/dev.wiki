@@ -1,3 +1,10 @@
 Welcome to the dev wiki!
 
-*(Hmm, can wiki pages be **searched**? And **exported**?)*
+Wiki pages
+- are **searchable**
+
+- are **exportable** - e.g. `dev.wiki`:
+
+```sh
+git clone https://github.com/txtguy/dev.wiki dev_wiki
+```
