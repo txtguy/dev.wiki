@@ -20,14 +20,20 @@ COMMENT
 
 wip() {
   local url=$1; shift
-  local dir=$1; shift
-
-  git clone --depth 1 --sparse "$url" "$dir"
-  cd "$dir"
-
+  local my_dir=$1; shift
+  local subdirs=$1; shift
+  
+  # // Do `clone` with SPARSE
+  git clone --depth 1 --sparse "$url" "$my_dir"
+  cd "$my_dir"
+  
+  # // Fetch TOP-level files
   git sparse-checkout init --cone
-}
-
-
-wip https://github.com/pallets/flask flask-sparse
+  
+  # // Fetch SUBDIRS
+  echo "$subdirs" | tr ' ' '\n'  | xargs -I{}  git sparse-checkout add {}
+}                                                        
+                                                         
+                                                         
+wip https://github.com/pallets/flask flask-sparse "docs tests"
 ```
