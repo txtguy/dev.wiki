@@ -32,6 +32,8 @@ wip() {
   
   # // Fetch SUBDIRS
   echo "$subdirs" | tr ' ' '\n'  | xargs -I{}  git sparse-checkout add {}
+
+  # // TODO: *MOVE* the SUBDIRS...
 }                                                        
                                                          
                                                          
